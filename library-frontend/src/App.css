@@ -1,0 +1,71 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f4f4f4;
+}
+
+.navbar{
+  background:#2c3e50;
+  color:white;
+  padding:15px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.navbar a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+}
+
+.container{
+  width:80%;
+  margin:auto;
+  padding:20px;
+}
+
+.form-container{
+  width:400px;
+  margin:40px auto;
+
+  background:white;
+
+  padding:20px;
+
+  border-radius:10px;
+
+  box-shadow:0 0 10px lightgray;
+}
+
+.form-container input{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+}
+
+.form-container button{
+  width:100%;
+  padding:10px;
+  background:green;
+  color:white;
+  border:none;
+}
+
+.card{
+  background:white;
+  padding:15px;
+  margin-top:15px;
+
+  border-radius:10px;
+
+  box-shadow:0 0 5px lightgray;
+}
+.book-card{
+    background:white;
+    padding:20px;
+    margin:15px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
